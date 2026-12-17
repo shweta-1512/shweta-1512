@@ -2,28 +2,23 @@
   <img src="assets/hero.svg" width="100%" alt="Shweta Mulage. Full-stack developer / Python / React &amp; Angular.">
 </p>
 
-<details><summary>Read the profile in plain text</summary>
+Hi, I'm Shweta. I’m learning full-stack development through my Python internship.
 
-<p>Shweta Mulage · Full-stack developer</p>
-<p>I built PropAdmin to help property teams assign tasks, review registrations and track complaints. My projects pair React or Angular interfaces with APIs and relational databases. I’m currently building Stagepass, an event booking app with Django, React and PostgreSQL.</p>
-<ul><li><a href="https://github.com/shweta-1512/PropAdmin">PropAdmin</a> — Manage property approvals, tasks and complaints with React and FastAPI.</li><li><a href="https://github.com/shweta-1512/E-commerce">E-commerce</a> — Fork of an Angular storefront for exploring products.</li><li><a href="https://github.com/shweta-1512/Python-Internship-Tasks">Python-Internship-Tasks</a> — Daily programming exercises and projects from my Python internship.</li><li><a href="https://github.com/shweta-1512/Ng-Training-Todo-App">Ng-Training-Todo-App</a> — A task list built while learning Angular and TypeScript.</li></ul>
-</details>
+Right now I’m working on **Stagepass**, an event booking app built with Django, React and PostgreSQL. One problem I worked on was keeping the ticket count accurate. Stagepass checks availability before confirming a booking and puts tickets back when someone cancels.
 
+## A few projects to explore
 
-<p align="center">
-  <img src="assets/about.svg" width="100%" alt="I build web apps with Python and TypeScript. From event tickets to property dashboards. I built PropAdmin to help property teams assign tasks, review registrations and track complaints. My projects pair React or Angular interfaces with APIs and relational databases. Right now: building Stagepass, an event booking app with Django, React and PostgreSQL.">
-</p>
+**[SafarSathi](https://github.com/shweta-1512/Python-Internship-Tasks/tree/main/Smart-Travel-Tourism-Portal)** · [Try the live demo](https://safersathi-byshwetamulage.vercel.app/)
 
-<p align="center">
-  <img src="assets/header-work.svg" width="100%" alt="Featured work">
-</p>
+I spent ten days of my internship building this travel site in React. You can browse destinations, compare packages and save favourites for later.
 
-<p align="center">
-  <a href="https://github.com/shweta-1512/PropAdmin"><img src="assets/project-1.svg" width="49%" alt="PropAdmin: Manage property approvals, tasks and complaints with React and FastAPI."></a>
-  <a href="https://github.com/shweta-1512/E-commerce"><img src="assets/project-2.svg" width="49%" alt="E-commerce: Fork of an Angular storefront for exploring products."></a>
-  <a href="https://github.com/shweta-1512/Python-Internship-Tasks"><img src="assets/project-3.svg" width="49%" alt="Python-Internship-Tasks: Daily programming exercises and projects from my Python internship."></a>
-  <a href="https://github.com/shweta-1512/Ng-Training-Todo-App"><img src="assets/project-4.svg" width="49%" alt="Ng-Training-Todo-App: A task list built while learning Angular and TypeScript."></a>
-</p>
+**[PropAdmin](https://github.com/shweta-1512/PropAdmin)**
+
+I used React and FastAPI to build a portal where property teams can approve registrations, assign tasks and follow up on complaints.
+
+**[Python internship tasks](https://github.com/shweta-1512/Python-Internship-Tasks)**
+
+I’ve kept the exercises organised by day so you can follow my progress from individual tasks to bigger projects.
 
 <p align="center">
   <img src="assets/tools.svg" width="100%" alt="Tools I use: py, django, fastapi, react, angular, ts, js, html, css, postgres, github, postman">
