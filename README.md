@@ -1,37 +1,36 @@
-<p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Shweta Mulage. Full-stack developer / Python / React &amp; Angular.">
-</p>
+<img src="assets/cover.svg" width="100%" alt="Shweta Mulage · Full-stack developer · Python, Django, React and Angular">
 
-Hi, I'm Shweta. I’m learning full-stack development through my Python internship.
+I’m Shweta, a full-stack developer learning through my Python internship. Right now I’m working on Stagepass, where I’ve been figuring out what happens between choosing an event and getting a ticket.
 
-Right now I’m working on **Stagepass**, an event booking app built with Django, React and PostgreSQL. One problem I worked on was keeping the ticket count accurate. Stagepass checks availability before confirming a booking and puts tickets back when someone cancels.
+## Selected work
 
-## A few projects to explore
+<img src="assets/stagepass.jpg" width="100%" alt="Stagepass dashboard showing event occupancy and booking status with sample data">
 
-**[SafarSathi](https://github.com/shweta-1512/Python-Internship-Tasks/tree/main/Smart-Travel-Tourism-Portal)** · [Try the live demo](https://safersathi-byshwetamulage.vercel.app/)
+### Stagepass · Django, React & PostgreSQL
 
-I spent ten days of my internship building this travel site in React. You can browse destinations, compare packages and save favourites for later.
+I built a booking flow that checks how many tickets are left, generates a QR ticket and returns cancelled tickets to the available count. [View the dashboard](assets/stagepass.jpg)
 
-**[PropAdmin](https://github.com/shweta-1512/PropAdmin)**
+<img src="assets/travel.jpg" width="100%" alt="SafarSathi travel planner home page">
 
-I used React and FastAPI to build a portal where property teams can approve registrations, assign tasks and follow up on complaints.
+### SafarSathi · React & Vite
 
-**[Python internship tasks](https://github.com/shweta-1512/Python-Internship-Tasks)**
+I spent ten days building this travel planner during my internship. You can explore destinations, compare packages and save favourites for later.
 
-I’ve kept the exercises organised by day so you can follow my progress from individual tasks to bigger projects.
+[Live demo](https://safersathi-byshwetamulage.vercel.app/) · [Source code](https://github.com/shweta-1512/Python-Internship-Tasks/tree/main/Smart-Travel-Tourism-Portal)
 
-<p align="center">
-  <img src="assets/tools.svg" width="100%" alt="Tools I use: py, django, fastapi, react, angular, ts, js, html, css, postgres, github, postman">
-</p>
+### PropAdmin · FastAPI, React & SQLite
 
-<p align="center">
-  <img src="profile/city-3d.svg" width="100%" alt="shweta-1512's last 12 months of contributions as an animated 3D city, one building per day, with public repositories, best streak and languages.">
-</p>
+I built separate views for property teams to review registrations, assign tasks and follow up on complaints. [Source code](https://github.com/shweta-1512/PropAdmin)
 
-<p align="center">
-  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of shweta-1512's contribution graph and eats the food in them, while every day with contributions stays.">
-</p>
+[Browse my internship work by day](https://github.com/shweta-1512/Python-Internship-Tasks)
 
+<details>
+<summary>My GitHub activity</summary>
+
+<img src="profile/city-3d.svg" width="100%" alt="My GitHub contributions over the past year">
+<img src="profile/fish.svg" width="100%" alt="Animated contribution calendar">
+
+</details>
 
 <!-- attribution -->
 <sub>Adapted for Shweta Mulage from <a href="https://github.com/Yadavbalbir/sudoengineer-resources/tree/main/github-profile">GitHub Profile, Alive by Yadavbalbir</a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></sub>
