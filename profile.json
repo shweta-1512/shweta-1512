@@ -1,0 +1,61 @@
+{
+  "username": "shweta-1512",
+  "name": "Shweta Mulage",
+  "accent": "#62e6cf",
+  "roles": [
+    "Full-stack developer",
+    "Python",
+    "React & Angular"
+  ],
+  "chips": [
+    "@shweta-1512",
+    "Web development"
+  ],
+  "headlines": [
+    "I build web apps with Python and TypeScript.",
+    "From event tickets to property dashboards."
+  ],
+  "about": "I built PropAdmin to help property teams assign tasks, review registrations and track complaints. My projects pair React or Angular interfaces with APIs and relational databases.",
+  "now": "building Stagepass, an event booking app with Django, React and PostgreSQL.",
+  "work_subtitle": "selected projects",
+  "projects": [
+    {
+      "repo": "PropAdmin",
+      "description": "Manage property approvals, tasks and complaints with React and FastAPI.",
+      "language": "Python",
+      "language_color": "#60a5fa"
+    },
+    {
+      "repo": "E-commerce",
+      "description": "Fork of an Angular storefront for exploring products.",
+      "language": "TypeScript",
+      "language_color": "#a78bfa"
+    },
+    {
+      "repo": "Python-Internship-Tasks",
+      "description": "Daily programming exercises and projects from my Python internship.",
+      "language": "Python",
+      "language_color": "#60a5fa"
+    },
+    {
+      "repo": "Ng-Training-Todo-App",
+      "description": "A task list built while learning Angular and TypeScript.",
+      "language": "TypeScript",
+      "language_color": "#a78bfa"
+    }
+  ],
+  "tools": [
+    "py",
+    "django",
+    "fastapi",
+    "react",
+    "angular",
+    "ts",
+    "js",
+    "html",
+    "css",
+    "postgres",
+    "github",
+    "postman"
+  ]
+}
