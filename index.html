@@ -169,7 +169,44 @@
       margin-top: 54px;
     }
     #about {
-      max-width: 690px;
+      margin-top: 42px;
+      padding: clamp(24px, 4.5vw, 58px);
+      background: #183f34;
+      border-radius: 22px;
+      color: #faf7ef;
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      align-items: center;
+      gap: clamp(30px, 5vw, 68px);
+      scroll-margin-top: 28px;
+    }
+    #about h2 {margin:0 0 24px;font-size:clamp(42px,5vw,64px)}
+    #about h2 i {color:#ffc299}
+    #about p {color:#f2f2e5;font-size:16px}
+    #about a {display:inline-block;margin-top:10px;color:#ffd0af;font-weight:600;font-size:15px}
+    #about a:hover {color:white}
+    #about a:focus-visible {outline-color:#ffd0af}
+    .pass {
+      background:#fbf4e5;
+      color:#183f34;
+      border-radius:12px;
+      box-shadow:6px 9px 0 #102f27;
+      transform:rotate(2deg);
+      position:relative;
+    }
+    .pass-title,.pass-end {display:flex;align-items:center;justify-content:space-between;gap:8px}
+    .pass-title {padding:18px 22px;background:#f5c299;border-radius:12px 12px 0 0;font:italic 26px Georgia}
+    .pass-title svg {width:32px;height:24px}
+    .pass dl {padding:0 23px;margin:22px 0}
+    .pass dt {font:600 11px monospace;color:#924226;text-transform:uppercase;letter-spacing:1.5px}
+    .pass dd {margin:4px 0 17px;font-size:15px;font-weight:600}
+    .pass-end {position:relative;border-top:2px dashed #b3ac95;padding:16px 22px;font:italic 19px Georgia}
+    .pass-end::before,.pass-end::after {content:"";position:absolute;top:-11px;left:-10px;background:#183f34;width:20px;height:20px;border-radius:50%}
+    .pass-end::after {left:auto;right:-10px}
+    .pass-end span {width:34%;height:25px;background:repeating-linear-gradient(90deg,#183f34 0 2px, transparent 2px 5px,#183f34 5px 6px,transparent 6px 8px,#183f34 8px 12px,transparent 12px 14px)}
+    @media(max-width:850px){
+      #about {grid-template-columns:1fr;padding-bottom:38px}
+      .pass {width:min(100%,390px);justify-self:center;transform:rotate(-1deg)}
     }
     a:focus-visible {
       outline: 3px solid #b8492b;
@@ -292,16 +329,25 @@
         <a href="https://github.com/shweta-1512/PropAdmin">Source code ↗</a>
       </div>
     </article>
-    <section id="about">
-      <h2>About <i>me</i></h2>
-      <p>
-        My Python internship started with daily exercises. As the projects grew,
-        I began connecting React screens to Django and FastAPI, testing requests
-        in Postman and tracking bookings in PostgreSQL.
-      </p>
-      <a href="https://github.com/shweta-1512/Python-Internship-Tasks"
-        >My internship work, day by day ↗</a
-      >
+    <section id="about" aria-labelledby="about-title">
+      <div>
+        <h2 id="about-title">About <i>me</i></h2>
+        <p>I’m Shweta. My Python internship started with small daily exercises. By the time I built SafarSathi, I was putting together a travel planner one page at a time.</p>
+        <p>These days I’m working on Stagepass. One detail I like about it is what happens when someone cancels a ticket. The spot opens up for the next person, and the original booking stays in their history.</p>
+        <a href="https://github.com/shweta-1512/Python-Internship-Tasks">Browse my internship projects ↗</a>
+      </div>
+      <div class="pass">
+        <div class="pass-title">My toolkit
+          <svg aria-hidden="true" viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5 2 12l7 7M23 5l7 7-7 7M19 2l-6 20"/></svg>
+        </div>
+        <dl>
+          <dt>Frontend</dt><dd>React · Angular · TypeScript</dd>
+          <dt>Backend</dt><dd>Python · Django · FastAPI</dd>
+          <dt>Databases</dt><dd>PostgreSQL · SQLite</dd>
+          <dt>Tools</dt><dd>Git · GitHub · Postman</dd>
+        </dl>
+        <div class="pass-end">Shweta Mulage<span aria-hidden="true"></span></div>
+      </div>
     </section>
   </main>
   <footer>
