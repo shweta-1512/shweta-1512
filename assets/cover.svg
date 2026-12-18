@@ -1,8 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 335"><rect width="1200" height="335" rx="24" fill="#f8f4e8"/><g fill="#193e33"><text x="68" y="78" font-family="monospace" font-size="20" letter-spacing="4">FULL-STACK DEVELOPER</text><text x="62" y="191" font-family="Georgia,serif" font-size="96" letter-spacing="-4">Shweta <tspan font-style="italic">Mulage</tspan></text><path d="M408 211Q563 195 726 216" stroke="#ca5a38" stroke-width="3" fill="none"/><text x="70" y="270" font-family="Georgia,serif" font-size="28">Python · Django · React · Angular</text></g><svg x="757" width="420" height="340" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 340">
-<defs><g id="b"><path transform="rotate(0)" d="M0 1Q-12 -5 -15 -33L-11 -45 -5 -43 0 -49 6 -45 11 -46Q24 -22 0 1" fill="#bf543a"/><path transform="rotate(0)" d="M0 -4l-4 -27M1 -6l5 -31" stroke="#983823" opacity=".45" fill="none"/><path transform="rotate(45)" d="M0 1Q-12 -5 -15 -33L-11 -45 -5 -43 0 -49 6 -45 11 -46Q24 -22 0 1" fill="#d86541"/><path transform="rotate(45)" d="M0 -4l-4 -27M1 -6l5 -31" stroke="#983823" opacity=".45" fill="none"/><path transform="rotate(90)" d="M0 1Q-12 -5 -15 -33L-11 -45 -5 -43 0 -49 6 -45 11 -46Q24 -22 0 1" fill="#e58559"/><path transform="rotate(90)" d="M0 -4l-4 -27M1 -6l5 -31" stroke="#983823" opacity=".45" fill="none"/><path transform="rotate(135)" d="M0 1Q-12 -5 -15 -33L-11 -45 -5 -43 0 -49 6 -45 11 -46Q24 -22 0 1" fill="#bf543a"/><path transform="rotate(135)" d="M0 -4l-4 -27M1 -6l5 -31" stroke="#983823" opacity=".45" fill="none"/><path transform="rotate(180)" d="M0 1Q-12 -5 -15 -33L-11 -45 -5 -43 0 -49 6 -45 11 -46Q24 -22 0 1" fill="#d86541"/><path transform="rotate(180)" d="M0 -4l-4 -27M1 -6l5 -31" stroke="#983823" opacity=".45" fill="none"/><path transform="rotate(225)" d="M0 1Q-12 -5 -15 -33L-11 -45 -5 -43 0 -49 6 -45 11 -46Q24 -22 0 1" fill="#e58559"/><path transform="rotate(225)" d="M0 -4l-4 -27M1 -6l5 -31" stroke="#983823" opacity=".45" fill="none"/><path transform="rotate(270)" d="M0 1Q-12 -5 -15 -33L-11 -45 -5 -43 0 -49 6 -45 11 -46Q24 -22 0 1" fill="#bf543a"/><path transform="rotate(270)" d="M0 -4l-4 -27M1 -6l5 -31" stroke="#983823" opacity=".45" fill="none"/><path transform="rotate(315)" d="M0 1Q-12 -5 -15 -33L-11 -45 -5 -43 0 -49 6 -45 11 -46Q24 -22 0 1" fill="#d86541"/><path transform="rotate(315)" d="M0 -4l-4 -27M1 -6l5 -31" stroke="#983823" opacity=".45" fill="none"/><circle r="12" fill="#5b3524"/><circle r="7" fill="#eeb653"/></g></defs>
-<path fill="#e8e4cf" d="M83 178A131 131 0 1 1 345 178A131 131 0 1 1 83 178"/>
-<g stroke="#294f40" fill="none" stroke-width="2.5"><path d="M220 340Q202 213 262 82M221 339Q200 210 110 151M234 340Q239 254 325 176M199 337Q167 279 81 271M219 307Q152 187 170 61"/></g>
-<g fill="#426850"><path d="M208 285Q209 211 121 203Q156 264 208 285M210 326Q152 306 113 315Q167 276 210 326M225 280Q239 202 277 181Q268 244 225 280M250 283Q284 243 369 249Q323 283 250 283M169 168Q109 140 141 62Q156 132 169 168M225 191Q184 160 198 111Q229 135 225 191M302 212Q332 197 362 209Q325 220 302 212"/></g>
-<use href="#b" transform="translate(259 92) rotate(-13) scale(1.34)"/><use href="#b" transform="translate(110 151) rotate(16) scale(1.05 .85)"/><use href="#b" transform="translate(326 175) rotate(32) scale(.78)"/>
-<path fill="#d77543" d="M170 70Q141 58 167 26Q187 52 170 70M89 271Q52 287 43 253Q80 244 89 271"/>
-</svg></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 335"><rect width="1200" height="335" rx="24" fill="#f8f4e8"/><g fill="#193e33"><text x="68" y="78" font-family="monospace" font-size="20" letter-spacing="4">FULL-STACK DEVELOPER</text><text x="62" y="191" font-family="Georgia,serif" font-size="96" letter-spacing="-4">Shweta <tspan font-style="italic">Mulage</tspan></text><path d="M408 211Q563 195 726 216" stroke="#ca5a38" stroke-width="3" fill="none"/><text x="70" y="270" font-family="Georgia,serif" font-size="28">Python · Django · React · Angular</text></g><svg x="757" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 340" width="420" height="340">
+<title>Developer with glasses working at a laptop</title>
+<circle cx="215" cy="181" r="140" fill="#e5e7d4"/>
+<g fill="#cc673b"><path d="M93 89q2 16 14 17-12 2-14 17-2-15-14-17 12-1 14-17M343 108q1 10 10 11-9 1-10 11-1-10-10-11 9-1 10-11M66 157q1 10 9 11-8 1-9 11-1-10-9-11 8-1 9-11"/></g>
+<g stroke="#30262a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+<g fill="#33272b"><path d="M231 83C214 31 262 6 289 30S310 91 272 99Z"/><path d="M164 179C124 127 157 51 223 52Q304 45 309 131C307 183 354 183 321 230Q258 267 178 216Z"/></g>
+<path d="M244 58Q240 27 272 27M274 36Q290 42 283 57M166 104Q171 72 206 67M284 96Q299 110 295 146T313 185" fill="none" stroke="#604343"/>
+<path d="M136 304Q139 222 174 212L208 197H254Q299 204 317 241L335 284Q340 309 312 311Z" fill="#d66943"/>
+<path d="M204 172L202 207Q210 232 250 204L244 157" fill="#d98c63"/>
+<path d="M163 120Q206 116 224 79Q244 120 270 124L268 144C294 122 299 168 265 166Q247 196 210 196Q159 191 163 120Z" fill="#f2b384"/>
+<path d="M255 110Q279 128 257 169Q287 137 263 105" fill="#33272b" stroke="none"/>
+<path d="M268 165C280 184 292 155 277 160" stroke="#ffcc68" fill="none" stroke-width="4"/>
+<path d="M172 126q8-6 16-2M216 122q9-6 18 0" fill="none" stroke-width="3.5"/>
+<g fill="#fff" fill-opacity=".13" stroke="#233c38"><circle cx="181" cy="145" r="19"/><circle cx="229" cy="144" r="21"/><path d="M200 142Q204 139 208 142M250 141L273 135" fill="none"/></g>
+<g fill="#30262a" stroke="none"><ellipse cx="180" cy="146" rx="4.2" ry="6.3"/><ellipse cx="225" cy="145" rx="4.4" ry="6.4"/><circle cx="181" cy="144" r="1.6" fill="white"/><circle cx="226" cy="143" r="1.6" fill="white"/></g>
+<path d="M202 150l-4 8 5 1" fill="none" stroke="#ba694f" stroke-width="1.6"/>
+<path d="M200 171q10 7 21-3" fill="none"/>
+<path d="M178 165l9 1M230 164l10-3" stroke="#df805f" stroke-width="6" opacity=".65"/>
+<path d="M191 207q19 40 69-1M287 239l9 37-45 7 3 26M295 276l14 3" fill="none" stroke="#923f30"/>
+<path d="M255 287Q225 279 207 304L256 305Z" fill="#efab7c"/>
+<path d="M61 210Q58 200 69 200H193Q202 200 204 208L229 305H86Z" fill="#235549"/>
+<path d="M68 205H193L218 301" fill="none" stroke="#508273"/>
+<path d="M84 302H261Q264 312 252 312H97Q87 312 84 302Z" fill="#608b79"/>
+<path d="M133 246l-10 8 12 7M151 243l-7 21M158 246l12 7-9 8" stroke="#fff2d7" fill="none" stroke-width="4"/>
+<path d="M370 276C401 265 393 302 370 300" fill="none" stroke="#25493e" stroke-width="5"/>
+<path d="M332 269H375L372 300Q370 312 354 312T335 301Z" fill="#fff5dd"/>
+<path d="M348 257q-10-8-2-17t-2-15M360 256q-6-6 0-13" fill="none" stroke="#a8aa94"/>
+<path d="M36 313H397" stroke="#25493e" stroke-width="3"/>
+</g></svg>
+</svg>

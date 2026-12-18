@@ -30,4 +30,6 @@ I built separate views for property teams to review registrations, assign tasks 
 <img src="profile/city-3d.svg" width="100%" alt="My GitHub contributions over the past year">
 <img src="profile/fish.svg" width="100%" alt="Animated contribution calendar">
 
+[Animation credits](CREDITS.md)
+
 </details>
