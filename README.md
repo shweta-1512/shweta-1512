@@ -22,6 +22,14 @@ I spent ten days building this travel planner during my internship. You can expl
 
 I built separate views for property teams to review registrations, assign tasks and follow up on complaints. [Source code](https://github.com/shweta-1512/PropAdmin)
 
+### To-do List · Angular · TypeScript · localStorage
+
+I built a task list in Angular. You can add, edit and delete tasks, and the list stays in your browser after a refresh. [Source code](https://github.com/shweta-1512/Ng-Training-Todo-App)
+
+### E-commerce · Angular · TypeScript · Fork
+
+This fork of an electronics storefront includes pages for phones, watches, earbuds and accessories, plus offers and a shopping cart. [Source code](https://github.com/shweta-1512/E-commerce)
+
 [Browse my internship work by day](https://github.com/shweta-1512/Python-Internship-Tasks)
 
 <details>
