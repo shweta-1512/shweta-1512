@@ -30,14 +30,14 @@ I built separate views for property teams to review registrations, assign tasks 
 
 I built a task list in Angular. You can add, edit and delete tasks, and the list stays in your browser after a refresh. [Source code](https://github.com/shweta-1512/Ng-Training-Todo-App)
 
-### E-commerce · Angular · TypeScript · Fork
+### Google Pixel Store Clone · Angular · TypeScript · Fork
 
-![E-commerce accessories preview](assets/store-accessories.jpg)
+![Google Pixel Store Clone accessories preview](assets/store-accessories.jpg)
 
 [Accessories](assets/store-accessories.jpg) · [Phones](assets/store-phones.jpg) · [Earbuds](assets/store-earbuds.jpg) · [Watches](assets/store-watches.jpg)
 
 
-This fork of an electronics storefront includes pages for phones, watches, earbuds and accessories, plus offers and a shopping cart. [Source code](https://github.com/shweta-1512/E-commerce)
+This Angular clone recreates the Google Pixel Store’s product pages for Pixel phones, Pixel Buds, Pixel Watch and accessories. [Source code](https://github.com/shweta-1512/E-commerce)
 
 ### EduSphere · Student Management
 
