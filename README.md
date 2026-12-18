@@ -32,6 +32,11 @@ I built a task list in Angular. You can add, edit and delete tasks, and the list
 
 ### E-commerce · Angular · TypeScript · Fork
 
+![E-commerce accessories preview](assets/store-accessories.jpg)
+
+[Accessories](assets/store-accessories.jpg) · [Phones](assets/store-phones.jpg) · [Earbuds](assets/store-earbuds.jpg) · [Watches](assets/store-watches.jpg)
+
+
 This fork of an electronics storefront includes pages for phones, watches, earbuds and accessories, plus offers and a shopping cart. [Source code](https://github.com/shweta-1512/E-commerce)
 
 ### EduSphere · Student Management

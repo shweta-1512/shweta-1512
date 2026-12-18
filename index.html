@@ -342,13 +342,16 @@
         <a href="https://github.com/shweta-1512/Ng-Training-Todo-App">Source code ↗</a>
       </div>
     </article>
-    <article>
-      <a href="https://github.com/shweta-1512/E-commerce" style="text-decoration:none" aria-label="E-commerce on GitHub">
-        <div class="plan" style="background:#253d52">
-          <svg viewBox="0 0 260 130" fill="none" stroke="#cde6dc" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M47 18h24l19 73h100l20-54H76M115 37v54M158 37v54M84 64h115M113 109a9 9 0 1 1-18 0 9 9 0 1 1 18 0M187 109a9 9 0 1 1-18 0 9 9 0 1 1 18 0"/></svg>
-          <span>E-commerce</span>
+    <article id="ecommerce">
+      <div class="edu-gallery" data-prefix="store" data-title="E-commerce">
+        <a href="assets/store-accessories.jpg" target="_blank" rel="noopener"><img src="assets/store-accessories.jpg" alt="Pixel accessories storefront — open full size"></a>
+        <div role="group" aria-label="E-commerce screenshots">
+          <button type="button" aria-pressed="true">Accessories</button>
+          <button type="button" aria-pressed="false">Phones</button>
+          <button type="button" aria-pressed="false">Earbuds</button>
+          <button type="button" aria-pressed="false">Watches</button>
         </div>
-      </a>
+      </div>
       <div>
         <small>05 / Angular · TypeScript · Fork</small>
         <h3>E-commerce</h3>
@@ -428,7 +431,7 @@
       tabs.forEach(item => item.setAttribute('aria-pressed', String(item === tab)));
       const label = tab.textContent;
       preview.src = gallery.querySelector('a').href = 'assets/' + (gallery.dataset.prefix || 'edu') + '-' + label.toLowerCase() + '.jpg';
-      preview.alt = (gallery.dataset.title || 'EduSphere') + ' ' + label + ' with sample data — open full size';
+      preview.alt = (gallery.dataset.title || 'EduSphere') + ' ' + label + ' — open full size';
     }));
     });
   </script>
