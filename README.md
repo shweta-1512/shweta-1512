@@ -38,13 +38,13 @@ I connected a React dashboard to a Django REST API so users can search student r
 
 [Dashboard](assets/edu-dashboard.jpg) · [Students](assets/edu-students.jpg) · [Courses](assets/edu-courses.jpg)
 
-### Student Registration Portal · Day 11
+### StudentHub · Student Registration Portal · Day 11
 
 I built a registration form that saves student details through a Django REST API. After signing up, students see their name and selected course on a personal dashboard. [Source code](https://github.com/shweta-1512/Python-Internship-Tasks/tree/main/Day-11/student-registration)
 
 ![Day 11 registration form](assets/day11-registration.jpg)
 
-[Registration form](assets/day11-registration.jpg) · [Student dashboard with sample data](assets/day11-dashboard.jpg)
+[Registration form](assets/day11-registration.jpg) · [Student dashboard with sample data](assets/day11-dashboard.jpg) · [About](assets/day11-about.jpg) · [Students](assets/day11-students.jpg) · [Contact](assets/day11-contact.jpg)
 
 [Browse my internship work by day](https://github.com/shweta-1512/Python-Internship-Tasks)
 
