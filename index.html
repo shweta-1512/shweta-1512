@@ -41,7 +41,11 @@
     }
     nav b {
       margin-right: auto;
-      font: italic bold 29px Georgia;
+      font: italic bold 24px Georgia;
+    }
+    nav b span {
+      font: 500 15px "Segoe UI", sans-serif;
+      color: #85432c;
     }
     header {
       display: grid;
@@ -173,7 +177,14 @@
     }
     @media (max-width: 760px) {
       nav {
-        gap: 15px;
+        flex-wrap: wrap;
+        gap: 12px 24px;
+      }
+      nav b {
+        width: 100%;
+      }
+      nav b span {
+        display: inline-block;
       }
       header,
       article {
@@ -200,7 +211,7 @@
     }
   </style>
   <nav>
-    <b>Sm.</b><a href="#work">Work</a><a href="#about">About</a
+    <b>Shweta Mulage <span>– Full Stack Developer</span></b><a href="#work">Work</a><a href="#about">About</a
     ><a href="https://github.com/shweta-1512">GitHub ↗</a>
   </nav>
   <header>
