@@ -34,6 +34,10 @@ This fork of an electronics storefront includes pages for phones, watches, earbu
 
 I connected a React dashboard to a Django REST API so users can search student records, add new students, update their details and review courses. [Source code](https://github.com/shweta-1512/Python-Internship-Tasks/tree/main/Day_20/Student-Management)
 
+![EduSphere dashboard with sample data](assets/edu-dashboard.jpg)
+
+[Dashboard](assets/edu-dashboard.jpg) · [Students](assets/edu-students.jpg) · [Courses](assets/edu-courses.jpg)
+
 ### Student Registration Portal · Day 11
 
 I built a registration form that saves student details through a Django REST API. After signing up, students see their name and selected course on a personal dashboard. [Source code](https://github.com/shweta-1512/Python-Internship-Tasks/tree/main/Day-11/student-registration)

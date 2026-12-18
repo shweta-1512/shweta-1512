@@ -246,6 +246,12 @@
         flex-wrap: wrap;
       }
     }
+  .edu-gallery{padding:4%;background:#e3e9dd;border-radius:15px}
+    .edu-gallery div{display:flex;justify-content:center;gap:4px;flex-wrap:wrap;margin-top:15px}
+    .edu-gallery button{background:none;border:0;border-radius:18px;color:#183f34;font:600 14px "Segoe UI",sans-serif;cursor:pointer;padding:10px}
+    .edu-gallery button[aria-pressed=true]{background:#183f34;color:white}
+    .edu-gallery button:focus-visible{outline:3px solid #a03f22}
+    @media(max-width:450px){.edu-gallery button{font-size:12px;padding:10px 6px}}
   </style>
   <nav>
     <b>Shweta Mulage <span>– Full Stack Developer</span></b><a href="#work">Work</a><a href="#about">About</a
@@ -357,15 +363,15 @@
         <a href="https://github.com/shweta-1512/E-commerce">Source code ↗</a>
       </div>
     </article>
-    <article>
-      <a href="https://github.com/shweta-1512/Python-Internship-Tasks/tree/main/Day_20/Student-Management" style="text-decoration:none" aria-label="EduSphere on GitHub">
-        <div class="plan" style="background:#41405e">
-          <svg viewBox="0 0 260 130" fill="none" stroke="#ffe2ae" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
-            <path d="M34 48 130 12 226 48 130 84Z M74 64V96Q130 125 186 96V64 M211 54V91L205 105H217L211 91"/>
-          </svg>
-          <span>EduSphere</span>
+    <article id="edusphere">
+      <div class="edu-gallery">
+        <a href="assets/edu-dashboard.jpg" target="_blank" rel="noopener"><img src="assets/edu-dashboard.jpg" alt="EduSphere Dashboard with sample data — open full size"></a>
+        <div role="group" aria-label="EduSphere screenshots">
+          <button type="button" aria-pressed="true">Dashboard</button>
+          <button type="button" aria-pressed="false">Students</button>
+          <button type="button" aria-pressed="false">Courses</button>
         </div>
-      </a>
+      </div>
       <div>
         <small>06 / React · Django REST Framework · SQLite</small>
         <h3>EduSphere · Student Management</h3>
@@ -421,4 +427,15 @@
   <footer>
     Shweta Mulage<a href="https://github.com/shweta-1512">@shweta-1512 ↗</a>
   </footer>
+  <script>
+    const gallery = document.querySelector('.edu-gallery');
+    const preview = gallery.querySelector('img');
+    const tabs = gallery.querySelectorAll('button');
+    tabs.forEach(tab => tab.addEventListener('click', () => {
+      tabs.forEach(item => item.setAttribute('aria-pressed', String(item === tab)));
+      const label = tab.textContent;
+      preview.src = gallery.querySelector('a').href = 'assets/edu-' + label.toLowerCase() + '.jpg';
+      preview.alt = 'EduSphere ' + label + ' with sample data — open full size';
+    }));
+  </script>
 </html>
