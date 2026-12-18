@@ -20,6 +20,10 @@ I spent ten days building this travel planner during my internship. You can expl
 
 ### PropAdmin · FastAPI, React & SQLite
 
+![PropAdmin login](assets/prop-login.jpg)
+
+[Login](assets/prop-login.jpg) · [Dashboard](assets/prop-dashboard.jpg) · [Projects](assets/prop-projects.jpg) · [Tasks](assets/prop-tasks.jpg) (sample data)
+
 I built separate views for property teams to review registrations, assign tasks and follow up on complaints. [Source code](https://github.com/shweta-1512/PropAdmin)
 
 ### To-do List · Angular · TypeScript · localStorage
