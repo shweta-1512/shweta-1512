@@ -30,6 +30,10 @@ I built a task list in Angular. You can add, edit and delete tasks, and the list
 
 This fork of an electronics storefront includes pages for phones, watches, earbuds and accessories, plus offers and a shopping cart. [Source code](https://github.com/shweta-1512/E-commerce)
 
+### EduSphere · Student Management
+
+I connected a React dashboard to a Django REST API so users can search student records, add new students, update their details and review courses. [Source code](https://github.com/shweta-1512/Python-Internship-Tasks/tree/main/Day_20/Student-Management)
+
 [Browse my internship work by day](https://github.com/shweta-1512/Python-Internship-Tasks)
 
 <details>
