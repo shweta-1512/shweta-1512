@@ -12,6 +12,7 @@ A full-stack event booking platform with secure authentication, event discovery,
 **Tech Stack:** React.js | Python | Django REST Framework | PostgreSQL | Neon | Vercel
 
 [![Live Demo](https://img.shields.io/badge/Live-Demo-22C55E?style=for-the-badge)](https://stagepass-byshweta.vercel.app/)
+[![Source Code](https://img.shields.io/badge/GitHub-Source_Code-black?style=for-the-badge)](https://github.com/shweta-1512/Stagepass)
 
 <details>
 <summary><b>Public Pages & User Interface</b></summary>
