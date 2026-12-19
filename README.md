@@ -66,3 +66,20 @@ I built a registration form that saves student details through a Django REST API
 [Animation credits](CREDITS.md)
 
 </details>
+
+### Stagepass - Event Booking & Management System
+
+A full-stack web application for event discovery, ticket booking, cancellation, and event management.
+
+**Tech Stack:** React.js | Python | Django REST Framework | PostgreSQL | Neon | Vercel
+
+**Key Features:**
+- User Authentication
+- Event Management
+- Ticket Booking and Cancellation
+- Booking History
+- Admin Dashboard
+- REST API Integration
+
+[![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge)](https://stagepass-byshweta.vercel.app)
+
