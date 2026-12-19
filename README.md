@@ -4,11 +4,76 @@ I’m Shweta, a full-stack developer learning through my Python internship. Righ
 
 ## Selected work
 
-<img src="assets/stagepass.jpg" width="100%" alt="Stagepass dashboard showing event occupancy and booking status with sample data">
 
-### Stagepass · Django, React & PostgreSQL
+### Stagepass - Event Booking & Management System
 
-I built a booking flow that checks how many tickets are left, generates a QR ticket and returns cancelled tickets to the available count. [View the dashboard](assets/stagepass.jpg)
+A full-stack event booking platform with secure authentication, event discovery, ticket booking, cancellation, admin management and automated email notifications.
+
+**Tech Stack:** React.js | Python | Django REST Framework | PostgreSQL | Neon | Vercel
+
+[![Live Demo](https://img.shields.io/badge/Live-Demo-22C55E?style=for-the-badge)](https://stagepass-byshweta.vercel.app/)
+
+<details>
+<summary><b>Public Pages & User Interface</b></summary>
+<br>
+
+| Explore Events | Saved Events |
+|---|---|
+| ![Events](assets/stagepass/events.png) | ![Saved Events](assets/stagepass/saved-events.png) |
+
+| About Stagepass | Contact Us |
+|---|---|
+| ![About](assets/stagepass/about.png) | ![Contact](assets/stagepass/contact.png) |
+
+**Login Page**
+
+![Login](assets/stagepass/login.png)
+
+</details>
+
+<details>
+<summary><b>User Account & Booking System</b></summary>
+<br>
+
+| Account Overview | My Bookings |
+|---|---|
+| ![Account](assets/stagepass/account-overview.png) | ![Bookings](assets/stagepass/my-bookings.png) |
+
+| Booking History | Simulated Test Payments |
+|---|---|
+| ![History](assets/stagepass/booking-history.png) | ![Payments](assets/stagepass/payments.png) |
+
+</details>
+
+<details>
+<summary><b>Admin Management Panel</b></summary>
+<br>
+
+**Admin Dashboard**
+
+![Admin Dashboard](assets/stagepass/admin-dashboard.png)
+
+| Manage Events | Manage Bookings |
+|---|---|
+| ![Events](assets/stagepass/admin-events.png) | ![Bookings](assets/stagepass/admin-bookings.png) |
+
+| Registered Users | Support Inbox |
+|---|---|
+| ![Users](assets/stagepass/admin-users.png) | ![Support](assets/stagepass/admin-support.png) |
+
+</details>
+
+<details>
+<summary><b>Automated Email Notifications</b></summary>
+<br>
+
+| Welcome Email | Password Reset Code | Password Reset Success |
+|---|---|---|
+| ![Welcome](assets/stagepass/email-welcome.png) | ![Reset Code](assets/stagepass/email-reset-code.png) | ![Reset Success](assets/stagepass/email-reset-success.png) |
+
+</details>
+
+---
 
 <img src="assets/travel.jpg" width="100%" alt="SafarSathi travel planner home page">
 
@@ -66,20 +131,3 @@ I built a registration form that saves student details through a Django REST API
 [Animation credits](CREDITS.md)
 
 </details>
-
-### Stagepass - Event Booking & Management System
-
-A full-stack web application for event discovery, ticket booking, cancellation, and event management.
-
-**Tech Stack:** React.js | Python | Django REST Framework | PostgreSQL | Neon | Vercel
-
-**Key Features:**
-- User Authentication
-- Event Management
-- Ticket Booking and Cancellation
-- Booking History
-- Admin Dashboard
-- REST API Integration
-
-[![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge)](https://stagepass-byshweta.vercel.app)
-
