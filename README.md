@@ -5,76 +5,24 @@ I’m Shweta, a full-stack developer learning through my Python internship. Righ
 ## Selected work
 
 
-### Stagepass - Event Booking & Management System
+### Stagepass · Django, React & PostgreSQL
 
-A full-stack event booking platform with secure authentication, event discovery, ticket booking, cancellation, admin management and automated email notifications.
+<a href="https://stagepass-byshweta.vercel.app/">
+<img src="assets/stagepass/events.png" width="100%" alt="Stagepass event booking platform">
+</a>
 
-**Tech Stack:** React.js | Python | Django REST Framework | PostgreSQL | Neon | Vercel
+[Events](assets/stagepass/events.png) · [Login](assets/stagepass/login.png) · [Saved Events](assets/stagepass/saved-events.png) · [About](assets/stagepass/about.png) · [Contact](assets/stagepass/contact.png)
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-22C55E?style=for-the-badge)](https://stagepass-byshweta.vercel.app/)
-[![Source Code](https://img.shields.io/badge/GitHub-Source_Code-black?style=for-the-badge)](https://github.com/shweta-1512/Stagepass)
+[Account](assets/stagepass/account-overview.png) · [My Bookings](assets/stagepass/my-bookings.png) · [Booking History](assets/stagepass/booking-history.png) · [Payments](assets/stagepass/payments.png)
 
-<details>
-<summary><b>Public Pages & User Interface</b></summary>
-<br>
+[Admin Dashboard](assets/stagepass/admin-dashboard.png) · [Manage Events](assets/stagepass/admin-events.png) · [Manage Bookings](assets/stagepass/admin-bookings.png) · [Users](assets/stagepass/admin-users.png) · [Support](assets/stagepass/admin-support.png)
 
-| Explore Events | Saved Events |
-|---|---|
-| ![Events](assets/stagepass/events.png) | ![Saved Events](assets/stagepass/saved-events.png) |
+[Welcome Email](assets/stagepass/email-welcome.png) · [Password Reset Code](assets/stagepass/email-reset-code.png) · [Reset Success](assets/stagepass/email-reset-success.png)
 
-| About Stagepass | Contact Us |
-|---|---|
-| ![About](assets/stagepass/about.png) | ![Contact](assets/stagepass/contact.png) |
+I built a full-stack event booking platform with secure authentication, event discovery, QR tickets, booking management, admin controls and automated email notifications.
 
-**Login Page**
+[Live demo](https://stagepass-byshweta.vercel.app/) · [Source code](https://github.com/shweta-1512/Stagepass)
 
-![Login](assets/stagepass/login.png)
-
-</details>
-
-<details>
-<summary><b>User Account & Booking System</b></summary>
-<br>
-
-| Account Overview | My Bookings |
-|---|---|
-| ![Account](assets/stagepass/account-overview.png) | ![Bookings](assets/stagepass/my-bookings.png) |
-
-| Booking History | Simulated Test Payments |
-|---|---|
-| ![History](assets/stagepass/booking-history.png) | ![Payments](assets/stagepass/payments.png) |
-
-</details>
-
-<details>
-<summary><b>Admin Management Panel</b></summary>
-<br>
-
-**Admin Dashboard**
-
-![Admin Dashboard](assets/stagepass/admin-dashboard.png)
-
-| Manage Events | Manage Bookings |
-|---|---|
-| ![Events](assets/stagepass/admin-events.png) | ![Bookings](assets/stagepass/admin-bookings.png) |
-
-| Registered Users | Support Inbox |
-|---|---|
-| ![Users](assets/stagepass/admin-users.png) | ![Support](assets/stagepass/admin-support.png) |
-
-</details>
-
-<details>
-<summary><b>Automated Email Notifications</b></summary>
-<br>
-
-| Welcome Email | Password Reset Code | Password Reset Success |
-|---|---|---|
-| ![Welcome](assets/stagepass/email-welcome.png) | ![Reset Code](assets/stagepass/email-reset-code.png) | ![Reset Success](assets/stagepass/email-reset-success.png) |
-
-</details>
-
----
 
 <img src="assets/travel.jpg" width="100%" alt="SafarSathi travel planner home page">
 
