@@ -144,12 +144,17 @@ A student registration portal that saves records through a Django REST API and d
 
 [Browse my internship work by day](https://github.com/shweta-1512/Python-Internship-Tasks)
 
+## GitHub Contributions
+
+My contribution activity over the past year.
+
+<img src="profile/fish.svg" width="100%" alt="Animated GitHub contribution calendar showing daily activity">
+
 <details>
-<summary>My GitHub activity</summary>
+<summary><b>Explore my 3D contribution city</b></summary>
 
-<img src="profile/city-3d.svg" width="100%" alt="My GitHub contributions over the past year">
-<img src="profile/fish.svg" width="100%" alt="Animated contribution calendar">
-
-[Animation credits](CREDITS.md)
+<img src="profile/city-3d.svg" width="100%" alt="3D city visualization of GitHub contributions">
 
 </details>
+
+<sub>[Animation credits](CREDITS.md)</sub>
