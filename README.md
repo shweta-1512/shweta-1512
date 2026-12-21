@@ -150,11 +150,8 @@ My contribution activity over the past year.
 
 <img src="profile/fish.svg" width="100%" alt="Animated GitHub contribution calendar showing daily activity">
 
-<details>
-<summary><b>Explore my 3D contribution city</b></summary>
+### 3D Contribution City
 
 <img src="profile/city-3d.svg" width="100%" alt="3D city visualization of GitHub contributions">
-
-</details>
 
 <sub>[Animation credits](CREDITS.md)</sub>
