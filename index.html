@@ -252,6 +252,11 @@
     .edu-gallery button[aria-pressed=true]{background:#183f34;color:white}
     .edu-gallery button:focus-visible{outline:3px solid #a03f22}
     @media(max-width:450px){.edu-gallery button{font-size:12px;padding:10px 6px}}
+    .travel-gallery{background:#f2ddca}
+    .travel-preview{display:block;width:100%;height:clamp(310px,36vw,460px);border:0;border-radius:10px;background:#faf7ef;box-shadow:0 10px 28px #0c302415}
+    .travel-gallery [hidden]{display:none!important}
+    .travel-open{display:block;text-align:center;margin-top:10px}
+    #stagepass .edu-gallery img{max-height:430px;object-fit:contain;background:#faf7ef}
   </style>
   <nav>
     <b>Shweta Mulage <span>– Full Stack Developer</span></b><a href="#work">Work</a><a href="#about">About</a
@@ -271,41 +276,67 @@
   </header>
   <main id="work">
     <h2>Selected <i>work</i></h2>
-    <article>
-      <a href="assets/stagepass.jpg"
-        ><img
-          src="assets/stagepass.jpg"
-          alt="Open Stagepass dashboard screenshot"
-      /></a>
+    <article id="stagepass">
+      <div class="edu-gallery" data-title="Stagepass">
+        <a href="assets/stagepass/events.png" target="_blank" rel="noopener"><img src="assets/stagepass/events.png" alt="Stagepass Events — open full size"></a>
+        <div role="group" aria-label="Stagepass screenshots">
+          <button type="button" data-src="assets/stagepass/events.png" aria-pressed="true">Events</button>
+          <button type="button" data-src="assets/stagepass/login.png" aria-pressed="false">Login</button>
+          <button type="button" data-src="assets/stagepass/saved-events.png" aria-pressed="false">Saved</button>
+          <button type="button" data-src="assets/stagepass/about.png" aria-pressed="false">About</button>
+          <button type="button" data-src="assets/stagepass/contact.png" aria-pressed="false">Contact</button>
+          <button type="button" data-src="assets/stagepass/account-overview.png" aria-pressed="false">Account</button>
+          <button type="button" data-src="assets/stagepass/my-bookings.png" aria-pressed="false">Bookings</button>
+          <button type="button" data-src="assets/stagepass/booking-history.png" aria-pressed="false">History</button>
+          <button type="button" data-src="assets/stagepass/payments.png" aria-pressed="false">Payments</button>
+          <button type="button" data-src="assets/stagepass/admin-dashboard.png" aria-pressed="false">Admin Dashboard</button>
+          <button type="button" data-src="assets/stagepass/admin-events.png" aria-pressed="false">Manage Events</button>
+          <button type="button" data-src="assets/stagepass/admin-bookings.png" aria-pressed="false">All Bookings</button>
+          <button type="button" data-src="assets/stagepass/admin-users.png" aria-pressed="false">Users</button>
+          <button type="button" data-src="assets/stagepass/admin-support.png" aria-pressed="false">Support</button>
+          <button type="button" data-src="assets/stagepass/email-welcome.png" aria-pressed="false">Welcome Email</button>
+          <button type="button" data-src="assets/stagepass/email-reset-code.png" aria-pressed="false">Reset Code</button>
+          <button type="button" data-src="assets/stagepass/email-reset-success.png" aria-pressed="false">Reset Success</button>
+        </div>
+      </div>
       <div>
-        <small>01 / Django · React · PostgreSQL</small>
+        <small>01 / Django REST Framework · React · Neon PostgreSQL</small>
         <h3>Stagepass</h3>
         <p>
-          I built a booking flow that checks how many tickets are left,
-          generates a QR ticket and returns cancelled tickets to the available
-          count.
+          A full-stack event booking platform with event discovery, QR tickets,
+          booking and cancellation, admin management and automated email notifications.
+          Payments run in demo and test mode.
         </p>
-        <a href="assets/stagepass.jpg">View dashboard ↗</a>
+        <a href="https://stagepass-byshweta.vercel.app/">Live demo ↗</a>
+        &nbsp;
+        <a href="https://github.com/shweta-1512/Stagepass">Source code ↗</a>
       </div>
     </article>
-    <article>
-      <a href="https://safersathi-byshwetamulage.vercel.app/"
-        ><img src="assets/travel.jpg" alt="Open SafarSathi"
-      /></a>
+    <article id="safarsathi">
+      <div class="edu-gallery travel-gallery" data-title="SafarSathi">
+        <a class="travel-home" href="https://safersathi-byshwetamulage.vercel.app/" target="_blank" rel="noopener"><img src="assets/travel.jpg" alt="SafarSathi home page"></a>
+        <iframe class="travel-preview" title="SafarSathi live page preview" loading="lazy" referrerpolicy="no-referrer" hidden></iframe>
+        <div role="group" aria-label="SafarSathi page previews">
+          <button type="button" data-page="/" aria-pressed="true">Home</button>
+          <button type="button" data-page="/destinations" aria-pressed="false">Destinations</button>
+          <button type="button" data-page="/packages" aria-pressed="false">Packages</button>
+          <button type="button" data-page="/favorites" aria-pressed="false">Favorites</button>
+          <button type="button" data-page="/contact" aria-pressed="false">Contact</button>
+          <button type="button" data-page="/about" aria-pressed="false">About</button>
+          <button type="button" data-page="/signin" aria-pressed="false">Login</button>
+        </div>
+        <a class="travel-open" href="https://safersathi-byshwetamulage.vercel.app/" target="_blank" rel="noopener" hidden>Open selected live page ↗</a>
+      </div>
       <div>
         <small>02 / React · Vite</small>
         <h3>SafarSathi</h3>
         <p>
           I spent ten days building this travel planner during my internship.
-          You can explore destinations, compare packages and save favourites for
-          later.
+          You can explore destinations, compare packages and save favourites for later.
         </p>
         <a href="https://safersathi-byshwetamulage.vercel.app/">Live demo ↗</a>
         &nbsp;
-        <a
-          href="https://github.com/shweta-1512/Python-Internship-Tasks/tree/main/Smart-Travel-Tourism-Portal"
-          >Code ↗</a
-        >
+        <a href="https://github.com/shweta-1512/Python-Internship-Tasks/tree/main/Smart-Travel-Tourism-Portal">Source code ↗</a>
       </div>
     </article>
     <article id="propadmin">
@@ -424,15 +455,33 @@
     Shweta Mulage<a href="https://github.com/shweta-1512">@shweta-1512 ↗</a>
   </footer>
   <script>
-    document.querySelectorAll('.edu-gallery').forEach(gallery => {
-    const preview = gallery.querySelector('img');
-    const tabs = gallery.querySelectorAll('button');
-    tabs.forEach(tab => tab.addEventListener('click', () => {
-      tabs.forEach(item => item.setAttribute('aria-pressed', String(item === tab)));
-      const label = tab.textContent;
-      preview.src = gallery.querySelector('a').href = 'assets/' + (gallery.dataset.prefix || 'edu') + '-' + label.toLowerCase() + '.jpg';
-      preview.alt = (gallery.dataset.title || 'EduSphere') + ' ' + label + ' — open full size';
-    }));
+    document.querySelectorAll('.edu-gallery:not(.travel-gallery)').forEach(gallery => {
+      const preview = gallery.querySelector('img');
+      const link = gallery.querySelector('a');
+      const tabs = gallery.querySelectorAll('button');
+      tabs.forEach(tab => tab.addEventListener('click', () => {
+        tabs.forEach(item => item.setAttribute('aria-pressed', String(item === tab)));
+        const label = tab.textContent.trim();
+        const path = tab.dataset.src || 'assets/' + (gallery.dataset.prefix || 'edu') + '-' + label.toLowerCase() + '.jpg';
+        preview.src = link.href = path;
+        preview.alt = (gallery.dataset.title || 'EduSphere') + ' ' + label + ' — open full size';
+      }));
     });
+    const travelGallery = document.querySelector('.travel-gallery');
+    const travelTabs = travelGallery.querySelectorAll('button');
+    const travelFrame = travelGallery.querySelector('iframe');
+    const travelHome = travelGallery.querySelector('.travel-home');
+    const travelOpen = travelGallery.querySelector('.travel-open');
+    travelTabs.forEach(tab => tab.addEventListener('click', () => {
+      travelTabs.forEach(item => item.setAttribute('aria-pressed', String(item === tab)));
+      const home = tab.dataset.page === '/';
+      travelHome.hidden = !home;
+      travelFrame.hidden = home;
+      travelOpen.hidden = home;
+      const url = 'https://safersathi-byshwetamulage.vercel.app' + tab.dataset.page;
+      travelOpen.href = url;
+      if (home) travelFrame.removeAttribute('src');
+      else { travelFrame.title = 'SafarSathi ' + tab.textContent.trim() + ' live preview'; travelFrame.src = url; }
+    }));
   </script>
 </html>
