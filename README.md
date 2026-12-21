@@ -142,8 +142,6 @@ A student registration portal that saves records through a Django REST API and d
 
 ---
 
-[Browse my internship work by day](https://github.com/shweta-1512/Python-Internship-Tasks)
-
 ## GitHub Contributions
 
 My contribution activity over the past year.
